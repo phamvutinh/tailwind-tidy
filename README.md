@@ -2,6 +2,10 @@
 
 A [Claude Code](https://claude.com/claude-code) skill that removes redundant CSS from a Tailwind project, keeps the pages looking the same, and tells you the result in one or two lines.
 
+![Running /tailwind-tidy: it scans the project, deletes dead CSS, replaces repeated buttons with one component, runs the checks and reports that CSS went from 100 to 16 lines](assets/demo.gif)
+
+*A real run on a small demo project, replayed at higher speed. The full run took 39 seconds.*
+
 First full run, on a copy of a production Next.js + Vite monorepo:
 
 > CSS went from 4,649 to 2,865 lines (-38%), custom classes from 309 to 155, and 188 class strings were shortened.
